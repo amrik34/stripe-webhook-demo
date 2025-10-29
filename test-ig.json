@@ -1,0 +1,13 @@
+{
+    "object": "page",
+    "entry": [
+    {
+    "messaging": [
+    {
+    "sender": { "id": "123" },
+    "message": { "text": "Hello from local test" }
+    }
+    ]
+    }
+    ]
+    }
